@@ -1,0 +1,37 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Molecular dynamics - large generated files
+*.xtc
+*.trr
+*.tng
+*.cpt
+*.edr
+*.tpr
+*.gro
+*.dcd
+*.nc
+*.h5
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Large computational outputs
+05_simulations/outputs/
+EOF

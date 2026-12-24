@@ -1,0 +1,10 @@
+name: master
+channels:
+  - conda-forge
+dependencies:
+  - rdkit=2026.09.3
+  - openmm=8.6.1
+  - mdtraj=1.11.1
+  - pdbfixer
+  - python=3.11
+  - biopython=1.88
