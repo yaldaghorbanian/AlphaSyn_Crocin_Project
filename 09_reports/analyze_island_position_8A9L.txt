@@ -1,0 +1,45 @@
+
+ISLAND POSITION ANALYSIS
+======================================================================
+
+Chain A
+Heavy atoms: 488
+Centroid: [89.675 95.192 98.   ]
+Bounding box minimum: [55.315 66.412 92.571]
+Bounding box maximum: [119.096 118.532 102.801]
+
+Chain B
+Heavy atoms: 45
+Centroid: [63.525 85.451 95.081]
+Bounding box minimum: [50.992 75.539 92.988]
+Bounding box maximum: [75.669 93.598 97.208]
+
+Chain C
+Heavy atoms: 37
+Centroid: [119.077 101.527  96.677]
+Bounding box minimum: [115.582  90.911  94.612]
+Bounding box maximum: [122.731 111.984  98.49 ]
+
+RESIDUE-LEVEL CONTACTS
+======================================================================
+
+Chain A vs Chain B
+A residue 85 -- B residue 6: 5 atom-pair contacts
+A residue 85 -- B residue 7: 4 atom-pair contacts
+A residue 85 -- B residue 8: 3 atom-pair contacts
+A residue 86 -- B residue 6: 2 atom-pair contacts
+A residue 87 -- B residue 4: 6 atom-pair contacts
+A residue 87 -- B residue 5: 7 atom-pair contacts
+A residue 87 -- B residue 6: 5 atom-pair contacts
+A residue 88 -- B residue 4: 1 atom-pair contacts
+A residue 89 -- B residue 2: 2 atom-pair contacts
+A residue 89 -- B residue 3: 3 atom-pair contacts
+A residue 89 -- B residue 4: 1 atom-pair contacts
+
+Chain A vs Chain C
+A residue 50 -- C residue 7: 3 atom-pair contacts
+A residue 53 -- C residue 5: 1 atom-pair contacts
+A residue 55 -- C residue 1: 3 atom-pair contacts
+A residue 55 -- C residue 3: 1 atom-pair contacts
+
+ANALYSIS COMPLETE

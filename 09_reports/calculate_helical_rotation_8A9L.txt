@@ -1,0 +1,32 @@
+
+HELICAL ROTATION ANALYSIS
+============================================================
+
+Operation 1
+Rotation matrix:
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]
+Rotation angle: 0.0 degrees
+Determinant: 1.0
+Orthogonality error: 0.0
+
+Operation 2
+Rotation matrix:
+[[ 0.999885  0.015135  0.      ]
+ [-0.015135  0.999885  0.      ]
+ [ 0.        0.        1.      ]]
+Rotation angle: 0.868942 degrees
+Determinant: 0.99999908
+Orthogonality error: 1.2990258676483553e-06
+
+Operation 3
+Rotation matrix:
+[[ 0.999885 -0.015135  0.      ]
+ [ 0.015135  0.999885  0.      ]
+ [ 0.        0.        1.      ]]
+Rotation angle: 0.868942 degrees
+Determinant: 0.99999908
+Orthogonality error: 1.2990258676483553e-06
+
+ANALYSIS COMPLETE

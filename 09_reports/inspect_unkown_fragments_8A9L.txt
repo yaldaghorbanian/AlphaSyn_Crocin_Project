@@ -1,0 +1,274 @@
+
+======================================================================
+_entity.
+======================================================================
+
+_entity.id
+  1
+  2
+  3
+  4
+
+_entity.type
+  polymer
+  water
+
+_entity.src_method
+  nat
+
+_entity.pdbx_description
+  Alpha-synuclein
+  Unknown fragment
+  water
+
+_entity.formula_weight
+  14476.108
+  783.958
+  627.775
+  18.015
+
+_entity.pdbx_number_of_molecules
+  1
+  6
+
+_entity.pdbx_ec
+  ?
+
+_entity.pdbx_mutation
+  ?
+
+_entity.pdbx_fragment
+  ?
+
+_entity.details
+  ?
+
+======================================================================
+_entity_poly.
+======================================================================
+
+_entity_poly.entity_id
+  1
+  2
+  3
+
+_entity_poly.type
+  polypeptide(L)
+
+_entity_poly.nstd_linkage
+  no
+
+_entity_poly.nstd_monomer
+  no
+
+_entity_poly.pdbx_seq_one_letter_code
+  MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQK
+TVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+  (UNK)(UNK)(UNK)(UNK)(UNK)(UNK)(UNK)(UNK)(UNK)
+  (UNK)(UNK)(UNK)(UNK)V(UNK)(UNK)
+
+_entity_poly.pdbx_seq_one_letter_code_can
+  MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQK
+TVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+  XXXXXXXXX
+  XXXXVXX
+
+_entity_poly.pdbx_strand_id
+  A
+  B
+  C
+
+_entity_poly.pdbx_target_identifier
+  ?
+
+======================================================================
+_entity_src_gen.
+======================================================================
+No entries found.
+
+======================================================================
+_entity_src_nat.
+======================================================================
+
+_entity_src_nat.entity_id
+  1
+  2
+  3
+
+_entity_src_nat.pdbx_src_id
+  1
+
+_entity_src_nat.pdbx_alt_source_flag
+  sample
+
+_entity_src_nat.pdbx_beg_seq_num
+  1
+
+_entity_src_nat.pdbx_end_seq_num
+  140
+  9
+  7
+
+_entity_src_nat.common_name
+  human
+  ?
+
+_entity_src_nat.pdbx_organism_scientific
+  Homo sapiens
+
+_entity_src_nat.pdbx_ncbi_taxonomy_id
+  9606
+
+_entity_src_nat.genus
+  ?
+
+_entity_src_nat.species
+  ?
+
+_entity_src_nat.strain
+  ?
+
+_entity_src_nat.tissue
+  ?
+
+_entity_src_nat.tissue_fraction
+  ?
+
+_entity_src_nat.pdbx_secretion
+  ?
+
+_entity_src_nat.pdbx_fragment
+  ?
+
+_entity_src_nat.pdbx_variant
+  ?
+
+_entity_src_nat.pdbx_cell_line
+  ?
+
+_entity_src_nat.pdbx_atcc
+  ?
+
+_entity_src_nat.pdbx_cellular_location
+  ?
+
+_entity_src_nat.pdbx_organ
+  ?
+
+_entity_src_nat.pdbx_organelle
+  ?
+
+_entity_src_nat.pdbx_cell
+  ?
+
+_entity_src_nat.pdbx_plasmid_name
+  ?
+
+_entity_src_nat.pdbx_plasmid_details
+  ?
+
+_entity_src_nat.details
+  ?
+
+======================================================================
+_pdbx_entity_src_syn.
+======================================================================
+No entries found.
+
+======================================================================
+_chem_comp.
+======================================================================
+
+_chem_comp.id
+  ALA
+  ASN
+  ASP
+  GLN
+  GLU
+  GLY
+  HIS
+  HOH
+  ILE
+  LEU
+  LYS
+  MET
+  PHE
+  PRO
+  SER
+  THR
+  TYR
+  UNK
+  VAL
+
+_chem_comp.type
+  L-peptide linking
+  peptide linking
+  non-polymer
+
+_chem_comp.mon_nstd_flag
+  y
+  .
+
+_chem_comp.name
+  ALANINE
+  ASPARAGINE
+  ASPARTIC ACID
+  GLUTAMINE
+  GLUTAMIC ACID
+  GLYCINE
+  HISTIDINE
+  WATER
+  ISOLEUCINE
+  LEUCINE
+  LYSINE
+  METHIONINE
+  PHENYLALANINE
+  PROLINE
+  SERINE
+  THREONINE
+  TYROSINE
+  UNKNOWN
+  VALINE
+
+_chem_comp.pdbx_synonyms
+  ?
+
+_chem_comp.formula
+  C3 H7 N O2
+  C4 H8 N2 O3
+  C4 H7 N O4
+  C5 H10 N2 O3
+  C5 H9 N O4
+  C2 H5 N O2
+  C6 H10 N3 O2 1
+  H2 O
+  C6 H13 N O2
+  C6 H15 N2 O2 1
+  C5 H11 N O2 S
+  C9 H11 N O2
+  C5 H9 N O2
+  C3 H7 N O3
+  C4 H9 N O3
+  C9 H11 N O3
+  C4 H9 N O2
+  C5 H11 N O2
+
+_chem_comp.formula_weight
+  89.093
+  132.118
+  133.103
+  146.144
+  147.129
+  75.067
+  156.162
+  18.015
+  131.173
+  147.195
+  149.211
+  165.189
+  115.130
+  105.093
+  119.119
+  181.189
+  103.120
+  117.146

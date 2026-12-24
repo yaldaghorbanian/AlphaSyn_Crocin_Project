@@ -1,0 +1,55 @@
+
+======================================================================
+1. HEAVY ATOM COUNTS
+======================================================================
+Chain A: 488 heavy atoms
+Chain B: 45 heavy atoms
+Chain C: 37 heavy atoms
+Chain D: 6 heavy atoms
+
+======================================================================
+2. INTERCHAIN DISTANCES
+======================================================================
+
+Chain A vs Chain B
+Minimum distance: 3.335 Å
+Atom-pair contacts <= 4.5 Å: 39
+
+Five closest atom pairs:
+  3.335 Å | A:SER87:OG -- B:UNK5:O
+  3.365 Å | A:SER87:OG -- B:UNK5:C
+  3.414 Å | A:ALA85:CB -- B:UNK7:O
+  3.466 Å | A:SER87:OG -- B:UNK5:N
+  3.554 Å | A:SER87:OG -- B:UNK6:CB
+
+Chain A vs Chain C
+Minimum distance: 3.079 Å
+Atom-pair contacts <= 4.5 Å: 8
+
+Five closest atom pairs:
+  3.079 Å | A:HIS50:NE2 -- C:UNK7:CB
+  3.447 Å | A:HIS50:CE1 -- C:UNK7:CB
+  3.727 Å | A:VAL55:CG2 -- C:UNK1:O
+  3.897 Å | A:VAL55:CG1 -- C:UNK1:CB
+  4.188 Å | A:VAL55:CG2 -- C:UNK3:CB
+
+Chain B vs Chain C
+Minimum distance: 45.229 Å
+Atom-pair contacts <= 4.5 Å: 0
+
+Five closest atom pairs:
+ 45.229 Å | B:UNK1:N -- C:UNK1:CB
+ 45.769 Å | B:UNK2:CB -- C:UNK1:CB
+ 45.897 Å | B:UNK2:CB -- C:UNK3:CB
+ 46.074 Å | B:UNK1:N -- C:UNK3:CB
+ 46.486 Å | B:UNK2:N -- C:UNK1:CB
+
+======================================================================
+3. STRUCTURE CONNECTIONS
+======================================================================
+No _struct_conn category found.
+
+======================================================================
+CONTACT ANALYSIS COMPLETE
+No structure modification performed.
+======================================================================

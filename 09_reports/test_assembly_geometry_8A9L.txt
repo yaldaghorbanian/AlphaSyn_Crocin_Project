@@ -1,0 +1,50 @@
+
+ASSEMBLY GEOMETRY
+=================================================================
+
+Operation 1
+Chain A: 488 atoms | Centroid = [89.675 95.192 98.   ]
+Chain B: 45 atoms | Centroid = [63.525 85.451 95.081]
+Chain C: 37 atoms | Centroid = [119.077 101.527  96.677]
+
+Operation 2
+Chain A: 488 atoms | Centroid = [89.708 95.243 93.231]
+Chain B: 45 atoms | Centroid = [63.413 85.899 90.312]
+Chain C: 37 atoms | Centroid = [119.202 101.132  91.908]
+
+Operation 3
+Chain A: 488 atoms | Centroid = [ 89.643  95.141 102.769]
+Chain B: 45 atoms | Centroid = [63.643 85.005 99.85 ]
+Chain C: 37 atoms | Centroid = [118.946 101.92  101.446]
+
+CHAIN A: CENTROID DISPLACEMENTS
+=================================================================
+
+Operation 1 vs Operation 2
+Displacement vector: [ 0.033  0.051 -4.769]
+Centroid distance: 4.769 Å
+
+Operation 1 vs Operation 3
+Displacement vector: [-0.032 -0.051  4.769]
+Centroid distance: 4.769 Å
+
+Operation 2 vs Operation 3
+Displacement vector: [-0.065 -0.102  9.538]
+Centroid distance: 9.539 Å
+
+CHAIN A: BOUNDING BOXES
+=================================================================
+
+Operation 1
+Minimum: [55.315 66.412 92.571]
+Maximum: [119.096 118.532 102.801]
+
+Operation 2
+Minimum: [55.463 66.3   87.802]
+Maximum: [118.98  118.493  98.032]
+
+Operation 3
+Minimum: [55.175 66.53  97.34 ]
+Maximum: [119.206 118.565 107.57 ]
+
+GEOMETRY TEST COMPLETE

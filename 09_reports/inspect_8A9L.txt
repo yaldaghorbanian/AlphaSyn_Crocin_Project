@@ -1,0 +1,579 @@
+
+===========================================================================
+1. ENTRY INFORMATION
+===========================================================================
+
+_entry.id
+  8A9L
+
+_struct.title
+  Cryo-EM structure of alpha-synuclein filaments from Parkinson's disease and dementia with Lewy bodies
+
+_exptl.method
+  ELECTRON MICROSCOPY
+
+_em_3d_reconstruction.resolution
+  2.2
+
+_refine.ls_d_res_high
+  2.2
+
+===========================================================================
+2. ENTITY INFORMATION
+===========================================================================
+
+_entity.id
+  1
+  2
+  3
+  4
+
+_entity.type
+  polymer
+  polymer
+  polymer
+  water
+
+_entity.pdbx_description
+  Alpha-synuclein
+  Unknown fragment
+  Unknown fragment
+  water
+
+_entity_poly.entity_id
+  1
+  2
+  3
+
+_entity_poly.type
+  polypeptide(L)
+  polypeptide(L)
+  polypeptide(L)
+
+_entity_poly.pdbx_seq_one_letter_code_can
+  MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQK
+TVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA
+  XXXXXXXXX
+  XXXXVXX
+
+_entity_poly.pdbx_strand_id
+  A
+  B
+  C
+
+===========================================================================
+3. CHAIN TO ENTITY MAPPING
+===========================================================================
+
+_struct_asym.id
+  A
+  B
+  C
+  D
+
+_struct_asym.entity_id
+  1
+  2
+  3
+  4
+
+===========================================================================
+4. ATOM-LEVEL SUMMARY
+===========================================================================
+Total atom-site records: 576
+Example atom: N, residue: GLY
+
+Chain: A
+  Auth chain: A
+  Entity ID: 1
+  Atom records: 488
+  Unique residues: 70
+  Residue names: {'GLY': 44, 'LYS': 81, 'THR': 63, 'GLU': 45, 'VAL': 98, 'LEU': 16, 'TYR': 12, 'SER': 12, 'HIS': 10, 'ALA': 45, 'GLN': 27, 'ASN': 8, 'ILE': 8, 'PHE': 11, 'ASP': 8}
+  Elements: {'N': 85, 'C': 305, 'O': 98}
+  Record types: {'ATOM': 488}
+  Models: ['1']
+
+Chain: B
+  Auth chain: see CIF mapping
+  Entity ID: 2
+  Atom records: 45
+  Unique residues: 9
+  Residue names: {'UNK': 45}
+  Elements: {'N': 9, 'C': 27, 'O': 9}
+  Record types: {'ATOM': 45}
+  Models: ['1']
+
+Chain: C
+  Auth chain: see CIF mapping
+  Entity ID: 3
+  Atom records: 37
+  Unique residues: 7
+  Residue names: {'UNK': 30, 'VAL': 7}
+  Elements: {'N': 7, 'C': 23, 'O': 7}
+  Record types: {'ATOM': 37}
+  Models: ['1']
+
+Chain: D
+  Auth chain: see CIF mapping
+  Entity ID: 4
+  Atom records: 6
+  Unique residues: 1
+  Residue names: {'HOH': 6}
+  Elements: {'O': 6}
+  Record types: {'HETATM': 6}
+  Models: ['1']
+
+===========================================================================
+5. UNOBSERVED / MISSING RESIDUE INFORMATION
+===========================================================================
+
+_pdbx_unobs_or_zero_occ_residues.id
+  1
+  2
+  3
+  4
+  5
+  6
+  7
+  8
+  9
+  10
+  11
+  12
+  13
+  14
+  15
+  16
+  17
+  18
+  19
+  20
+  21
+  22
+  23
+  24
+  25
+  26
+  27
+  28
+  29
+  30
+  31
+  32
+  33
+  34
+  35
+  36
+  37
+  38
+  39
+  40
+  41
+  42
+  43
+  44
+  45
+  46
+  47
+  48
+  49
+  50
+  51
+  52
+  53
+  54
+  55
+  56
+  57
+  58
+  59
+  60
+  61
+  62
+  63
+  64
+  65
+  66
+  67
+  68
+  69
+  70
+
+_pdbx_unobs_or_zero_occ_residues.polymer_flag
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+  Y
+
+_pdbx_unobs_or_zero_occ_residues.auth_asym_id
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+  A
+
+_pdbx_unobs_or_zero_occ_residues.auth_seq_id
+  1
+  2
+  3
+  4
+  5
+  6
+  7
+  8
+  9
+  10
+  11
+  12
+  13
+  14
+  15
+  16
+  17
+  18
+  19
+  20
+  21
+  22
+  23
+  24
+  25
+  26
+  27
+  28
+  29
+  30
+  101
+  102
+  103
+  104
+  105
+  106
+  107
+  108
+  109
+  110
+  111
+  112
+  113
+  114
+  115
+  116
+  117
+  118
+  119
+  120
+  121
+  122
+  123
+  124
+  125
+  126
+  127
+  128
+  129
+  130
+  131
+  132
+  133
+  134
+  135
+  136
+  137
+  138
+  139
+  140
+
+_pdbx_unobs_or_zero_occ_residues.auth_comp_id
+  MET
+  ASP
+  VAL
+  PHE
+  MET
+  LYS
+  GLY
+  LEU
+  SER
+  LYS
+  ALA
+  LYS
+  GLU
+  GLY
+  VAL
+  VAL
+  ALA
+  ALA
+  ALA
+  GLU
+  LYS
+  THR
+  LYS
+  GLN
+  GLY
+  VAL
+  ALA
+  GLU
+  ALA
+  ALA
+  GLY
+  LYS
+  ASN
+  GLU
+  GLU
+  GLY
+  ALA
+  PRO
+  GLN
+  GLU
+  GLY
+  ILE
+  LEU
+  GLU
+  ASP
+  MET
+  PRO
+  VAL
+  ASP
+  PRO
+  ASP
+  ASN
+  GLU
+  ALA
+  TYR
+  GLU
+  MET
+  PRO
+  SER
+  GLU
+  GLU
+  GLY
+  TYR
+  GLN
+  ASP
+  TYR
+  GLU
+  PRO
+  GLU
+  ALA
+
+_pdbx_unobs_or_zero_occ_residues.occupancy_flag
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+  1
+
+===========================================================================
+6. ALTERNATE LOCATION / OCCUPANCY
+===========================================================================
+Alternate location identifiers: {'.': 576}
+Occupancy values: {'1.00': 576}
+
+===========================================================================
+7. INITIAL SUMMARY
+===========================================================================
+PDB ID: ['8A9L']
+Number of atom-site records: 576
+Number of structural asym IDs: 4
+Number of entities: 4
+Number of chains with atom records: 4
+Number of models: 1
+
+IMPORTANT:
+This is an inventory only. No chains or residues have been modified.

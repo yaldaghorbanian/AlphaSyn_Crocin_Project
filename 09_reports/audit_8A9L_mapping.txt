@@ -1,0 +1,846 @@
+
+===========================================================================
+1. CHAIN MAPPING
+===========================================================================
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: A | Auth chain: A | Entity: 1
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: B | Auth chain: B | Entity: 2
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: C | Auth chain: C | Entity: 3
+Label chain: D | Auth chain: A | Entity: 4
+Label chain: D | Auth chain: A | Entity: 4
+Label chain: D | Auth chain: A | Entity: 4
+Label chain: D | Auth chain: A | Entity: 4
+Label chain: D | Auth chain: A | Entity: 4
+Label chain: D | Auth chain: A | Entity: 4
+
+===========================================================================
+2. RESIDUE MAPPING
+===========================================================================
+
+CHAIN A
+------------------------------------------------------------
+Auth chain=  A | Label seq=  31 | Auth seq=  31 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  32 | Auth seq=  32 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  33 | Auth seq=  33 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  34 | Auth seq=  34 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  35 | Auth seq=  35 | Label comp= GLU | Auth comp= GLU
+Auth chain=  A | Label seq=  36 | Auth seq=  36 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  37 | Auth seq=  37 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  38 | Auth seq=  38 | Label comp= LEU | Auth comp= LEU
+Auth chain=  A | Label seq=  39 | Auth seq=  39 | Label comp= TYR | Auth comp= TYR
+Auth chain=  A | Label seq=  40 | Auth seq=  40 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  41 | Auth seq=  41 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  42 | Auth seq=  42 | Label comp= SER | Auth comp= SER
+Auth chain=  A | Label seq=  43 | Auth seq=  43 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  44 | Auth seq=  44 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  45 | Auth seq=  45 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  46 | Auth seq=  46 | Label comp= GLU | Auth comp= GLU
+Auth chain=  A | Label seq=  47 | Auth seq=  47 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  48 | Auth seq=  48 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  49 | Auth seq=  49 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  50 | Auth seq=  50 | Label comp= HIS | Auth comp= HIS
+Auth chain=  A | Label seq=  51 | Auth seq=  51 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  52 | Auth seq=  52 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  53 | Auth seq=  53 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  54 | Auth seq=  54 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  55 | Auth seq=  55 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  56 | Auth seq=  56 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  57 | Auth seq=  57 | Label comp= GLU | Auth comp= GLU
+Auth chain=  A | Label seq=  58 | Auth seq=  58 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  59 | Auth seq=  59 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  60 | Auth seq=  60 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  61 | Auth seq=  61 | Label comp= GLU | Auth comp= GLU
+Auth chain=  A | Label seq=  62 | Auth seq=  62 | Label comp= GLN | Auth comp= GLN
+Auth chain=  A | Label seq=  63 | Auth seq=  63 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  64 | Auth seq=  64 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  65 | Auth seq=  65 | Label comp= ASN | Auth comp= ASN
+Auth chain=  A | Label seq=  66 | Auth seq=  66 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  67 | Auth seq=  67 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  68 | Auth seq=  68 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  69 | Auth seq=  69 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  70 | Auth seq=  70 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  71 | Auth seq=  71 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  72 | Auth seq=  72 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  73 | Auth seq=  73 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  74 | Auth seq=  74 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  75 | Auth seq=  75 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  76 | Auth seq=  76 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  77 | Auth seq=  77 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  78 | Auth seq=  78 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  79 | Auth seq=  79 | Label comp= GLN | Auth comp= GLN
+Auth chain=  A | Label seq=  80 | Auth seq=  80 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  81 | Auth seq=  81 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  82 | Auth seq=  82 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  83 | Auth seq=  83 | Label comp= GLU | Auth comp= GLU
+Auth chain=  A | Label seq=  84 | Auth seq=  84 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  85 | Auth seq=  85 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  86 | Auth seq=  86 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  87 | Auth seq=  87 | Label comp= SER | Auth comp= SER
+Auth chain=  A | Label seq=  88 | Auth seq=  88 | Label comp= ILE | Auth comp= ILE
+Auth chain=  A | Label seq=  89 | Auth seq=  89 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  90 | Auth seq=  90 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  91 | Auth seq=  91 | Label comp= ALA | Auth comp= ALA
+Auth chain=  A | Label seq=  92 | Auth seq=  92 | Label comp= THR | Auth comp= THR
+Auth chain=  A | Label seq=  93 | Auth seq=  93 | Label comp= GLY | Auth comp= GLY
+Auth chain=  A | Label seq=  94 | Auth seq=  94 | Label comp= PHE | Auth comp= PHE
+Auth chain=  A | Label seq=  95 | Auth seq=  95 | Label comp= VAL | Auth comp= VAL
+Auth chain=  A | Label seq=  96 | Auth seq=  96 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  97 | Auth seq=  97 | Label comp= LYS | Auth comp= LYS
+Auth chain=  A | Label seq=  98 | Auth seq=  98 | Label comp= ASP | Auth comp= ASP
+Auth chain=  A | Label seq=  99 | Auth seq=  99 | Label comp= GLN | Auth comp= GLN
+Auth chain=  A | Label seq= 100 | Auth seq= 100 | Label comp= LEU | Auth comp= LEU
+
+CHAIN B
+------------------------------------------------------------
+Auth chain=  B | Label seq=   1 | Auth seq=   1 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   2 | Auth seq=   2 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   3 | Auth seq=   3 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   4 | Auth seq=   4 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   5 | Auth seq=   5 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   6 | Auth seq=   6 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   7 | Auth seq=   7 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   8 | Auth seq=   8 | Label comp= UNK | Auth comp= UNK
+Auth chain=  B | Label seq=   9 | Auth seq=   9 | Label comp= UNK | Auth comp= UNK
+
+CHAIN C
+------------------------------------------------------------
+Auth chain=  C | Label seq=   1 | Auth seq=   1 | Label comp= UNK | Auth comp= UNK
+Auth chain=  C | Label seq=   2 | Auth seq=   2 | Label comp= UNK | Auth comp= UNK
+Auth chain=  C | Label seq=   3 | Auth seq=   3 | Label comp= UNK | Auth comp= UNK
+Auth chain=  C | Label seq=   4 | Auth seq=   4 | Label comp= UNK | Auth comp= UNK
+Auth chain=  C | Label seq=   5 | Auth seq=   5 | Label comp= VAL | Auth comp= VAL
+Auth chain=  C | Label seq=   6 | Auth seq=   6 | Label comp= UNK | Auth comp= UNK
+Auth chain=  C | Label seq=   7 | Auth seq=   7 | Label comp= UNK | Auth comp= UNK
+
+CHAIN D
+------------------------------------------------------------
+Auth chain=  A | Label seq=   . | Auth seq= 201 | Label comp= HOH | Auth comp= HOH
+Auth chain=  A | Label seq=   . | Auth seq= 202 | Label comp= HOH | Auth comp= HOH
+Auth chain=  A | Label seq=   . | Auth seq= 203 | Label comp= HOH | Auth comp= HOH
+Auth chain=  A | Label seq=   . | Auth seq= 204 | Label comp= HOH | Auth comp= HOH
+Auth chain=  A | Label seq=   . | Auth seq= 205 | Label comp= HOH | Auth comp= HOH
+Auth chain=  A | Label seq=   . | Auth seq= 206 | Label comp= HOH | Auth comp= HOH
+
+===========================================================================
+3. WATER ATOM RECORDS
+===========================================================================
+label_asym_id=D | auth_asym_id=A | label_atom_id=O | auth_atom_id=O | label_comp_id=HOH | auth_comp_id=HOH | label_seq_id=. | auth_seq_id=201 | Cartn_x=109.546 | Cartn_y=91.956 | Cartn_z=99.904 | occupancy=1.00
+label_asym_id=D | auth_asym_id=A | label_atom_id=O | auth_atom_id=O | label_comp_id=HOH | auth_comp_id=HOH | label_seq_id=. | auth_seq_id=202 | Cartn_x=94.028 | Cartn_y=91.484 | Cartn_z=96.057 | occupancy=1.00
+label_asym_id=D | auth_asym_id=A | label_atom_id=O | auth_atom_id=O | label_comp_id=HOH | auth_comp_id=HOH | label_seq_id=. | auth_seq_id=203 | Cartn_x=94.113 | Cartn_y=105.168 | Cartn_z=98.398 | occupancy=1.00
+label_asym_id=D | auth_asym_id=A | label_atom_id=O | auth_atom_id=O | label_comp_id=HOH | auth_comp_id=HOH | label_seq_id=. | auth_seq_id=204 | Cartn_x=66.465 | Cartn_y=95.827 | Cartn_z=97.761 | occupancy=1.00
+label_asym_id=D | auth_asym_id=A | label_atom_id=O | auth_atom_id=O | label_comp_id=HOH | auth_comp_id=HOH | label_seq_id=. | auth_seq_id=205 | Cartn_x=99.775 | Cartn_y=108.449 | Cartn_z=95.598 | occupancy=1.00
+label_asym_id=D | auth_asym_id=A | label_atom_id=O | auth_atom_id=O | label_comp_id=HOH | auth_comp_id=HOH | label_seq_id=. | auth_seq_id=206 | Cartn_x=87.090 | Cartn_y=103.453 | Cartn_z=95.649 | occupancy=1.00
+
+===========================================================================
+4. POLYMER SEQUENCE SCHEME
+===========================================================================
+Label chain=A | Entity=1 | Sequence position=1 | Residue=MET | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=2 | Residue=ASP | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=3 | Residue=VAL | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=4 | Residue=PHE | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=5 | Residue=MET | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=6 | Residue=LYS | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=7 | Residue=GLY | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=8 | Residue=LEU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=9 | Residue=SER | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=10 | Residue=LYS | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=11 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=12 | Residue=LYS | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=13 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=14 | Residue=GLY | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=15 | Residue=VAL | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=16 | Residue=VAL | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=17 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=18 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=19 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=20 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=21 | Residue=LYS | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=22 | Residue=THR | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=23 | Residue=LYS | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=24 | Residue=GLN | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=25 | Residue=GLY | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=26 | Residue=VAL | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=27 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=28 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=29 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=30 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=31 | Residue=GLY | Author position=31 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=32 | Residue=LYS | Author position=32 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=33 | Residue=THR | Author position=33 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=34 | Residue=LYS | Author position=34 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=35 | Residue=GLU | Author position=35 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=36 | Residue=GLY | Author position=36 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=37 | Residue=VAL | Author position=37 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=38 | Residue=LEU | Author position=38 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=39 | Residue=TYR | Author position=39 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=40 | Residue=VAL | Author position=40 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=41 | Residue=GLY | Author position=41 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=42 | Residue=SER | Author position=42 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=43 | Residue=LYS | Author position=43 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=44 | Residue=THR | Author position=44 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=45 | Residue=LYS | Author position=45 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=46 | Residue=GLU | Author position=46 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=47 | Residue=GLY | Author position=47 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=48 | Residue=VAL | Author position=48 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=49 | Residue=VAL | Author position=49 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=50 | Residue=HIS | Author position=50 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=51 | Residue=GLY | Author position=51 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=52 | Residue=VAL | Author position=52 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=53 | Residue=ALA | Author position=53 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=54 | Residue=THR | Author position=54 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=55 | Residue=VAL | Author position=55 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=56 | Residue=ALA | Author position=56 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=57 | Residue=GLU | Author position=57 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=58 | Residue=LYS | Author position=58 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=59 | Residue=THR | Author position=59 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=60 | Residue=LYS | Author position=60 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=61 | Residue=GLU | Author position=61 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=62 | Residue=GLN | Author position=62 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=63 | Residue=VAL | Author position=63 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=64 | Residue=THR | Author position=64 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=65 | Residue=ASN | Author position=65 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=66 | Residue=VAL | Author position=66 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=67 | Residue=GLY | Author position=67 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=68 | Residue=GLY | Author position=68 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=69 | Residue=ALA | Author position=69 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=70 | Residue=VAL | Author position=70 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=71 | Residue=VAL | Author position=71 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=72 | Residue=THR | Author position=72 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=73 | Residue=GLY | Author position=73 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=74 | Residue=VAL | Author position=74 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=75 | Residue=THR | Author position=75 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=76 | Residue=ALA | Author position=76 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=77 | Residue=VAL | Author position=77 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=78 | Residue=ALA | Author position=78 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=79 | Residue=GLN | Author position=79 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=80 | Residue=LYS | Author position=80 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=81 | Residue=THR | Author position=81 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=82 | Residue=VAL | Author position=82 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=83 | Residue=GLU | Author position=83 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=84 | Residue=GLY | Author position=84 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=85 | Residue=ALA | Author position=85 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=86 | Residue=GLY | Author position=86 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=87 | Residue=SER | Author position=87 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=88 | Residue=ILE | Author position=88 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=89 | Residue=ALA | Author position=89 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=90 | Residue=ALA | Author position=90 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=91 | Residue=ALA | Author position=91 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=92 | Residue=THR | Author position=92 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=93 | Residue=GLY | Author position=93 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=94 | Residue=PHE | Author position=94 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=95 | Residue=VAL | Author position=95 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=96 | Residue=LYS | Author position=96 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=97 | Residue=LYS | Author position=97 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=98 | Residue=ASP | Author position=98 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=99 | Residue=GLN | Author position=99 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=100 | Residue=LEU | Author position=100 | Author chain=A
+Label chain=A | Entity=1 | Sequence position=101 | Residue=GLY | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=102 | Residue=LYS | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=103 | Residue=ASN | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=104 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=105 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=106 | Residue=GLY | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=107 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=108 | Residue=PRO | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=109 | Residue=GLN | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=110 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=111 | Residue=GLY | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=112 | Residue=ILE | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=113 | Residue=LEU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=114 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=115 | Residue=ASP | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=116 | Residue=MET | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=117 | Residue=PRO | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=118 | Residue=VAL | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=119 | Residue=ASP | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=120 | Residue=PRO | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=121 | Residue=ASP | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=122 | Residue=ASN | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=123 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=124 | Residue=ALA | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=125 | Residue=TYR | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=126 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=127 | Residue=MET | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=128 | Residue=PRO | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=129 | Residue=SER | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=130 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=131 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=132 | Residue=GLY | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=133 | Residue=TYR | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=134 | Residue=GLN | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=135 | Residue=ASP | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=136 | Residue=TYR | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=137 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=138 | Residue=PRO | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=139 | Residue=GLU | Author position=? | Author chain=A
+Label chain=A | Entity=1 | Sequence position=140 | Residue=ALA | Author position=? | Author chain=A
+
+===========================================================================
+AUDIT COMPLETE — NO STRUCTURE MODIFICATION
+===========================================================================
